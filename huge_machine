@@ -1,0 +1,14 @@
+I recently structured an Operations Support & Business Intelligence portfolio project focused on tracking production pace and operation sign-offs from March 11, 2026 to April 10, 2026 (22 days).
+The brief started with a 22 units/day target across two shifts (07:00–16:48 and 16:48–02:02, accounting for alignment briefings and meal breaks) and required consolidating four tables — TEMPO_DE_PROCESSO, BAIXA_DE_OPERACOES, SUPERVISOR, and STEPS — into a single management view.
+What the dashboard was designed to deliver
+Pace vs. execution: A minute-level comparison of standard process time against actual time per work cell with a TAKT Time reference line.
+Sizing & simulation: A cell headcount table with an interactive TAKT control (≤ 10 min for the baseline scenario; > 10 min for alternative simulation), estimated daily capacity, and a clear active-TAKT indicator.
+Leadership view: A supervisor chart tracking the simple average of sign-offs exceeding 80% of process time across each supervisor's cells.
+Key operational findings
+Output: 469 completed machines (21.3 units/day average) — close to target, yet marked by noticeable swings.
+Bottlenecks: C07 (84 min) and C05 (49 min) ran above the 45-minute TAKT, with similar averages across models A, B, C, and D — pointing to line balancing and flow rather than a single model.
+Data reliability: C05 showed a zero average actual time while C01 and C02 exceeded process time, alongside team-level utilization gaps that warrant investigation.
+Recommended next steps Before changing headcount or targets, prioritize auditing C05, C01, and C02 logs, rebalancing C07 and C05, and using TAKT simulation to test more predictable scenarios.
+How do you prioritize log sanitation versus capacity adjustments when shop-floor timestamps diverge from engineering standards?
+#Analytics #BusinessIntelligence #Operations #ContinuousImprovement #LeanManufacturing #DataDriven.
+
